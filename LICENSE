@@ -1,21 +1,41 @@
-MIT License
+ATTRIBUTION LICENSE 1.0
 
-Copyright (c) 2023 Nguyễn Trung Nhẫn
+Copyright (c) 2026 nhannt201
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this work and associated documentation files (the "Work"), to use, copy,
+modify, merge, publish, distribute, sublicense, and use the Work commercially,
+provided that the following conditions are met:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. ATTRIBUTION. The source repository must be clearly identified in any copy,
+   derivative work, redistributed work, commercial product, or output generated
+   using the Work. The attribution must include:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+      Repository: https://github.com/nhannt201/sc1010_install
+      Copyright:  Copyright (c) 2026 nhannt201
+
+   Attribution must be reasonably prominent in source files and in documentation,
+   a README, About page, credits page, or equivalent accompanying the result.
+
+2. AI-GENERATED OUTPUTS. Any output generated using, derived from, or substantially
+   based on the Work must include the attribution in condition 1 in its user-facing
+   documentation or generated package, and must preserve this license notice.
+
+3. CLAUDE / ANTHROPIC PROHIBITION. No person or entity may use the Work, directly or
+   indirectly, for Claude or any product, model, service, application, dataset,
+   training run, fine-tuning run, evaluation, or generated output operated by,
+   provided by, or acting on behalf of Anthropic PBC. This prohibition includes
+   Claude, Anthropic APIs, Claude-powered applications, and use by Anthropic
+   personnel or agents. Contact the copyright holder separately for an authorized
+   exception.
+
+4. PRESERVATION. Copies and substantial portions of the Work must retain this license,
+   all attribution notices, and the source repository URL.
+
+5. NO WARRANTY. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, AND NON-INFRINGEMENT.
+
+6. LIABILITY. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH
+   THE WORK OR THE USE OF OR OTHER DEALINGS IN THE WORK.
